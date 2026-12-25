@@ -3,5 +3,5 @@
 
 [![Linkedin Badge](https://img.shields.io/badge/-LinkedIn-blue?style=flat-square&logo=Linkedin&logoColor=white&link=[https://www.linkedin.com/in/muhammadahmadsiddiqui/](https://www.linkedin.com/in/mahmadsiddiqui/))]([https://www.linkedin.com/in/muhammadahmadsiddiqui/](https://www.linkedin.com/in/mahmadsiddiqui/)) 
 [![GitHub followers](https://img.shields.io/github/followers/muhammadahmadsiddiqui?label=Follow&style=social)](https://github.com/muhammadahmadsiddiqui)
-[![Gmail Badge](https://img.shields.io/badge/-asahmadsiddiqui-c14438?style=flat-square&logo=Gmail&logoColor=white&link=mailto:asahmadsiddiqui@gmail.com)](mailto:asahmadsiddiqui@gmail.com)
+[![Gmail Badge](https://img.shields.io/badge/-Email-c14438?style=flat-square&logo=Gmail&logoColor=white&link=mailto:asahmadsiddiqui@gmail.com)](mailto:asahmadsiddiqui@gmail.com)
 ---
